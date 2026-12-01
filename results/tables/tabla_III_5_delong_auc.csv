@@ -1,0 +1,4 @@
+Comparación (A vs B),AUC A,AUC B,ΔAUC (A − B),IC95 % individual de ΔAUC
+efficientnet_b3 vs resnet50,0.819,0.772,+0.047,-0.007 a +0.102
+efficientnet_b3 vs densenet121,0.819,0.792,+0.027,-0.030 a +0.084
+resnet50 vs densenet121,0.772,0.792,-0.020,-0.085 a +0.045

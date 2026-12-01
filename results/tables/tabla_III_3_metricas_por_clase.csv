@@ -1,0 +1,7 @@
+Arquitectura,Clase,Precisión,Recall,F1,Soporte
+efficientnet_b3,BI-RADS 2 (benigno),0.894,0.86,0.877,293
+efficientnet_b3,BI-RADS 4-5 (sospechoso),0.468,0.545,0.503,66
+resnet50,BI-RADS 2 (benigno),0.916,0.778,0.841,293
+resnet50,BI-RADS 4-5 (sospechoso),0.409,0.682,0.511,66
+densenet121,BI-RADS 2 (benigno),0.888,0.863,0.875,293
+densenet121,BI-RADS 4-5 (sospechoso),0.459,0.515,0.486,66

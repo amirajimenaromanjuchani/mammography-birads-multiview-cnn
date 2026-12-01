@@ -1,0 +1,4 @@
+Arquitectura,TP,FP,TN,FN
+efficientnet_b3,36,41,252,30
+resnet50,45,65,228,21
+densenet121,34,40,253,32

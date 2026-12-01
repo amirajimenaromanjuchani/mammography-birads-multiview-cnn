@@ -1,0 +1,10 @@
+# Entorno usado en la corrida: Python 3.13, torch 2.11.0+cu130, GPU Tesla T4 (Kaggle).
+# Antes de publicar, reemplaza estas líneas por las versiones exactas de tu entorno
+# (en Kaggle: !pip freeze | grep -i -E "^(torch|torchvision|numpy|pandas|scikit-learn|scipy|matplotlib)=").
+torch>=2.4
+torchvision>=0.19
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib

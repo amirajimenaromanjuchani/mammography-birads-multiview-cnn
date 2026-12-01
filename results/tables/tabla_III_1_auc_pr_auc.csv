@@ -1,0 +1,4 @@
+Arquitectura,AUC,AUC IC95,PR-AUC,PR-AUC IC95,Prevalencia
+efficientnet_b3,0.819,0.760-0.874,0.532,0.414-0.664,0.184
+resnet50,0.772,0.693-0.844,0.545,0.415-0.682,0.184
+densenet121,0.792,0.724-0.856,0.515,0.395-0.656,0.184

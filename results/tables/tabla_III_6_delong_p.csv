@@ -1,0 +1,4 @@
+Comparación (A vs B),z,p (DeLong),p ajustado (Bonferroni),Decisión (α = 0.05)
+efficientnet_b3 vs resnet50,+1.70,0.089,0.268,No significativa
+efficientnet_b3 vs densenet121,+0.94,0.349,1.000,No significativa
+resnet50 vs densenet121,-0.60,0.549,1.000,No significativa

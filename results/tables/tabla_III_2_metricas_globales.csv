@@ -1,0 +1,4 @@
+Arquitectura,Accuracy,Balanced Accuracy,Precision (VPP),Precision (VPP) IC95,Recall (Sensibilidad),Sensibilidad IC95,Especificidad,Especificidad IC95,F1
+efficientnet_b3,0.802,0.703,0.468,0.354-0.583,0.545,0.420-0.667,0.86,0.818-0.900,0.503
+resnet50,0.76,0.73,0.409,0.315-0.500,0.682,0.563-0.800,0.778,0.727-0.826,0.511
+densenet121,0.799,0.689,0.459,0.347-0.581,0.515,0.389-0.638,0.863,0.824-0.902,0.486

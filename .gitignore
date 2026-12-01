@@ -1,0 +1,26 @@
+# Datos de pacientes e imágenes (NUNCA subir)
+data/*
+!data/README.md
+*.zip
+*.png.bak
+dataset_final_v2.csv
+splits_seed88.csv
+etiquetas_vindr_pacientes.csv
+resultados_oof.csv
+predicciones_vindr.csv
+val_pred.csv
+
+# Pesos y logits
+*.pth
+*.pt
+
+# Salidas completas de las corridas (solo se publican tablas y figuras agregadas en results/)
+resultados/
+resultados_externa_vindr/
+*.log
+
+# Entorno
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
